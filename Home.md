@@ -12,11 +12,11 @@ The technologies needed are MySQL Workbench, Git, Java and Java IDE.
 *  *) Config your global user - log with your GitHub credentials.
 *  *) Write `git clone <project's url>`
 * You can use IntelliJ:
- * ) Go to File
- * ) Go to new project 
- * ) Choose new project using git repository
- * ) Config your global user - log with your GitHub credentials.
- * ) Test the connection
+*  * ) Go to File
+*  * ) Go to new project 
+*  * ) Choose new project using git repository
+*  * ) Config your global user - log with your GitHub credentials.
+*  * ) Test the connection
 2. Once the project is cloned, you have to configure your database.
 * * Go in MySQL Workbench 
 * * Open new connection
