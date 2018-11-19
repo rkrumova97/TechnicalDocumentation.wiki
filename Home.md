@@ -8,9 +8,9 @@ The technologies needed are MySQL Workbench, Git, Java and Java IDE.
 ## Steps
 1. You have two ways to clone the project:
 * You can use Git Bash : 
- *) Install Git Bash
- *) Config your global user - log with your GitHub credentials.
- *) Write `git clone <project's url>`
+*  *) Install Git Bash
+*  *) Config your global user - log with your GitHub credentials.
+*  *) Write `git clone <project's url>`
 * You can use IntelliJ:
  * ) Go to File
  * ) Go to new project 
@@ -18,10 +18,10 @@ The technologies needed are MySQL Workbench, Git, Java and Java IDE.
  * ) Config your global user - log with your GitHub credentials.
  * ) Test the connection
 2. Once the project is cloned, you have to configure your database.
-* Go in MySQL Workbench 
-* Open new connection
-* Create new database, called "secret_santa"
-* Check your user
+* * Go in MySQL Workbench 
+* * Open new connection
+* * Create new database, called "secret_santa"
+* * Check your user
 3. Go to IntelliJ and write the name of the database, user and password
 
 ## Result
