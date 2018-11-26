@@ -1,6 +1,3 @@
- *  If you are going to deduct them - 
-* To get their deduction: 
-
 ## Summary
 In this section you will learn how to deduct numbers with the calculator application.
 
