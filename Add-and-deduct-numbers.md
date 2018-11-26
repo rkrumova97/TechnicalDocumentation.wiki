@@ -12,8 +12,8 @@ To begin with the calculating of the numbers first you have to have the calculat
 *  Now, once you open the app, you have to do the following:
  1. Select the first one of your numbers
  2. According to what you are going to do:
-   * If you want to add the numbers - select "+"
-   * If you are going to deduct them - select "-"
+     *  If you want to add the numbers - select "+"
+     *  If you are going to deduct them - select "-"
  3. Select your other number
  4. Select the symbol "=" to see the result.
 
