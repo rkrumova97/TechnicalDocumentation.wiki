@@ -2,7 +2,7 @@
 ## Summary
 If you correctly follow the steps, you should run the project on your computer at the end.
 
-##Prerequisites
+## Prerequisites
 The technologies needed are MySQL Workbench, Git, Java and Java IDE.
 
 ## Steps
