@@ -1,0 +1,1 @@
+![Infographic for technical documentation graphics](https://github.com/rkrumova97/HelloByRumy/blob/master/doc.jpg)
